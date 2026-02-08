@@ -1,0 +1,11 @@
+name: RDP
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - name: Test
+        run: echo "RDP workflow enabled"
